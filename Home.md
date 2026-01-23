@@ -26,3 +26,46 @@ Later in the day, Aisha receives a message from a regular patron, who asks if th
 ### Evening
 
 At the end of the day, Aisha reflects on the library’s challenges. “We’ve built a great community space, but it’s hard to keep everything running smoothly without proper organization,” she sighs.
+
+
+# Business Requirement
+
+* BR1: TBD
+
+# Use Cases
+
+* UC1: TBD
+    * [FR1.1:TBD](TBD)
+    * [FR1.2:TBD](TBD)
+    * [FR1.3:TBD](TBD)
+    * [NFR1.1:TBD](TBD)
+* UC2: TBD
+    * [FR2.1:TBD](TBD)
+    * [FR2.2:TBD](TBD)
+    * [FR2.3:TBD](TBD)
+* UC3: TBD
+    * [FR3.1:TBD](TBD)
+    * [FR3.2:TBD](TBD)
+* UC4: TBD
+    * [FR4.1:TBD](TBD)
+    * [FR4.2:TBD](TBD)
+* UC5: TBD
+    * [FR5.1:TBD](TBD)
+    * [FR5.2:TBD](TBD)
+    * [NFR5.1:TBD](TBD)
+
+# Constraints
+
+1. The UI will be console-based.
+2. You have to use dotnet latest version (10 currently)
+
+
+# Prototype
+
+[Link to Prototype](url)
+
+# Prioritization
+
+### Prioritization explanation
+
+
