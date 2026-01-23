@@ -30,26 +30,26 @@ At the end of the day, Aisha reflects on the library’s challenges. “We’ve 
 
 # Business Requirement
 
-* BR1: TBD
+* BR1: We create a software that helps a small community library manage its books and daily activities in an organized way. The purpose of this Library Management System project is to replace manual record keeping with a software that tracks book availability, borrowing, returns, renewals, and inventory, making library operations easier, more accurate, and efficient.
 
 # Use Cases
 
-* UC1: TBD
+* UC1: Search Book Availability
     * [FR1.1:TBD](TBD)
     * [FR1.2:TBD](TBD)
     * [FR1.3:TBD](TBD)
     * [NFR1.1:TBD](TBD)
-* UC2: TBD
+* UC2: Borrow Book
     * [FR2.1:TBD](TBD)
     * [FR2.2:TBD](TBD)
     * [FR2.3:TBD](TBD)
-* UC3: TBD
+* UC3: Return Book
     * [FR3.1:TBD](TBD)
     * [FR3.2:TBD](TBD)
-* UC4: TBD
+* UC4: Renew Borrowed Book
     * [FR4.1:TBD](TBD)
     * [FR4.2:TBD](TBD)
-* UC5: TBD
+* UC5: Manage Inventory
     * [FR5.1:TBD](TBD)
     * [FR5.2:TBD](TBD)
     * [NFR5.1:TBD](TBD)
