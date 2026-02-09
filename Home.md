@@ -63,10 +63,12 @@ At the end of the day, Aisha reflects on the library’s challenges. “We’ve 
 
 # Prototype
 
-[Link to Prototype](url)
+[Prototype](https://github.com/ebenezermamidi-bsu/CS690-Project-LibraryManagementSystem/wiki/Prototype)
 
 # Prioritization
 
-### Prioritization explanation
+The use cases and their functional requirements are prioritized based on how critical they are to the daily needs of the library and how they address the problems described in the scenario. High-priority requirements focus on core tasks such as searching book availability, borrowing and returning books, and identifying overdue items, since these are main problems for Aisha. Medium and low-priority requirements, such as renewals, inventory organization, and reminders, are can improve convenience and efficiency but are not required for basic usability.
+
+Non-functional requirements were given lower priority overall and attached only where necessary, as the system is a simple console application. They focus mainly on usability, and reliability to ensure the system is practical and dependable.
 
 
