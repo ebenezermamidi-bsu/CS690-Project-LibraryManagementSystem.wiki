@@ -40,7 +40,7 @@ At the end of the day, Aisha reflects on the library’s challenges. “We’ve 
 * UC4: Manage Inventory
 * UC5: Track and Remind Overdue Books
 
-# Functional & Non Functional Requirements
+# Functional Requirements
 
 * UC1: Search and Check Book Availability
     * [FR1.1:The system must allow users to search books by title, author or topic.](https://github.com/ebenezermamidi-bsu/CS690-Project-LibraryManagementSystem/issues/1)
@@ -61,10 +61,9 @@ At the end of the day, Aisha reflects on the library’s challenges. “We’ve 
     * [FR5.2:The system should display a list of overdue books and borrowers.](https://github.com/ebenezermamidi-bsu/CS690-Project-LibraryManagementSystem/issues/12)
     * [FR5.3:The system may generate reminders for overdue returns.](https://github.com/ebenezermamidi-bsu/CS690-Project-LibraryManagementSystem/issues/13)
 
-# Non Functional Requirements
-
-    * [NFR1:The system should display interactive menu options for users.](https://github.com/ebenezermamidi-bsu/CS690-Project-LibraryManagementSystem/issues/14)
-    * [NFR2:The system must reliably calculate overdue status using the system date.](https://github.com/ebenezermamidi-bsu/CS690-Project-LibraryManagementSystem/issues/15)
+# Non-Functional Requirements
+* [NFR1:The system should display interactive menu options for users.](https://github.com/ebenezermamidi-bsu/CS690-Project-LibraryManagementSystem/issues/14)
+* [NFR2:The system must reliably calculate overdue status using the system date.](https://github.com/ebenezermamidi-bsu/CS690-Project-LibraryManagementSystem/issues/15)
 
 # Constraints
 
