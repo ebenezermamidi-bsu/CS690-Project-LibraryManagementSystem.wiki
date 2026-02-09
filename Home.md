@@ -52,7 +52,7 @@ At the end of the day, Aisha reflects on the library’s challenges. “We’ve 
 * UC5: Track and Remind Overdue Books
     * [FR5.1:The system must identify overdue books based on stored due dates.](https://github.com/ebenezermamidi-bsu/CS690-Project-LibraryManagementSystem/issues/11)
     * [FR5.2:The system should display a list of overdue books and borrowers.](https://github.com/ebenezermamidi-bsu/CS690-Project-LibraryManagementSystem/issues/12)
-    * [FR5.2:The system may generate reminders for overdue returns.](https://github.com/ebenezermamidi-bsu/CS690-Project-LibraryManagementSystem/issues/13)
+    * [FR5.3:The system may generate reminders for overdue returns.](https://github.com/ebenezermamidi-bsu/CS690-Project-LibraryManagementSystem/issues/13)
     * [NFR5.1:The system must reliably calculate overdue status using the system date.](https://github.com/ebenezermamidi-bsu/CS690-Project-LibraryManagementSystem/issues/15)
 
 # Constraints
