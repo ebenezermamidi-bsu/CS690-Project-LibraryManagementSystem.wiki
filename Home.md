@@ -35,6 +35,14 @@ At the end of the day, Aisha reflects on the library’s challenges. “We’ve 
 # Use Cases
 
 * UC1: Search and Check Book Availability
+* UC2: Borrow and Return a Book
+* UC3: Renew a Borrowed Book
+* UC4: Manage Inventory
+* UC5: Track and Remind Overdue Books
+
+# Functional Requirements
+
+* UC1: Search and Check Book Availability
     * [FR1.1:The system must allow users to search books by title, author or topic.](https://github.com/ebenezermamidi-bsu/CS690-Project-LibraryManagementSystem/issues/1)
     * [FR1.2:The system must display whether a book is available or checked out.](https://github.com/ebenezermamidi-bsu/CS690-Project-LibraryManagementSystem/issues/2)
     * [FR1.3:The system should display whether a checked-out book is overdue.](https://github.com/ebenezermamidi-bsu/CS690-Project-LibraryManagementSystem/issues/3)
