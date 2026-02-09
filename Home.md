@@ -34,25 +34,26 @@ At the end of the day, Aisha reflects on the library’s challenges. “We’ve 
 
 # Use Cases
 
-* UC1: Search Book Availability
-    * [FR1.1:TBD](TBD)
-    * [FR1.2:TBD](TBD)
-    * [FR1.3:TBD](TBD)
-    * [NFR1.1:TBD](TBD)
-* UC2: Borrow Book
-    * [FR2.1:TBD](TBD)
-    * [FR2.2:TBD](TBD)
-    * [FR2.3:TBD](TBD)
-* UC3: Return Book
-    * [FR3.1:TBD](TBD)
-    * [FR3.2:TBD](TBD)
-* UC4: Renew Borrowed Book
-    * [FR4.1:TBD](TBD)
-    * [FR4.2:TBD](TBD)
-* UC5: Manage Inventory
-    * [FR5.1:TBD](TBD)
-    * [FR5.2:TBD](TBD)
-    * [NFR5.1:TBD](TBD)
+* UC1: Search and Check Book Availability
+    * [FR1.1:The system must allow users to search books by title, author or topic.](https://github.com/ebenezermamidi-bsu/CS690-Project-LibraryManagementSystem/issues/1)
+    * [FR1.2:The system must display whether a book is available or checked out.](https://github.com/ebenezermamidi-bsu/CS690-Project-LibraryManagementSystem/issues/2)
+    * [FR1.3:The system should display whether a checked-out book is overdue.](https://github.com/ebenezermamidi-bsu/CS690-Project-LibraryManagementSystem/issues/3)
+    * [NFR1.1:The system should display interactive menu options for users.](https://github.com/ebenezermamidi-bsu/CS690-Project-LibraryManagementSystem/issues/14)
+* UC2: Borrow and Return a Book
+    * [FR2.1:The system must record when a book is borrowed.](https://github.com/ebenezermamidi-bsu/CS690-Project-LibraryManagementSystem/issues/4)
+    * [FR2.2:The system must assign and store a due date for borrowed books.](https://github.com/ebenezermamidi-bsu/CS690-Project-LibraryManagementSystem/issues/5)
+    * [FR2.3:The system must update the book status when a book is returned.](https://github.com/ebenezermamidi-bsu/CS690-Project-LibraryManagementSystem/issues/6)
+* UC3: Renew a Borrowed Book
+    * [FR3.1:The system should allow renewal of a borrowed book.](https://github.com/ebenezermamidi-bsu/CS690-Project-LibraryManagementSystem/issues/7)
+    * [FR3.2:The system should update the due date after renewal.](https://github.com/ebenezermamidi-bsu/CS690-Project-LibraryManagementSystem/issues/8)
+* UC4: Manage Inventory
+    * [FR4.1:The system must allow adding new books to the inventory.](https://github.com/ebenezermamidi-bsu/CS690-Project-LibraryManagementSystem/issues/9)
+    * [FR4.2:The system should allow updating book details such as category or location.](https://github.com/ebenezermamidi-bsu/CS690-Project-LibraryManagementSystem/issues/10)
+* UC5: Track and Remind Overdue Books
+    * [FR5.1:The system must identify overdue books based on stored due dates.](https://github.com/ebenezermamidi-bsu/CS690-Project-LibraryManagementSystem/issues/11)
+    * [FR5.2:The system should display a list of overdue books and borrowers.](https://github.com/ebenezermamidi-bsu/CS690-Project-LibraryManagementSystem/issues/12)
+    * [FR5.2:The system may generate reminders for overdue returns.](https://github.com/ebenezermamidi-bsu/CS690-Project-LibraryManagementSystem/issues/13)
+    * [NFR5.1:The system must reliably calculate overdue status using the system date.](https://github.com/ebenezermamidi-bsu/CS690-Project-LibraryManagementSystem/issues/15)
 
 # Constraints
 
