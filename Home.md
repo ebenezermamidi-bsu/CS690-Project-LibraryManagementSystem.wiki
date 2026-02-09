@@ -46,7 +46,6 @@ At the end of the day, Aisha reflects on the library’s challenges. “We’ve 
     * [FR1.1:The system must allow users to search books by title, author or topic.](https://github.com/ebenezermamidi-bsu/CS690-Project-LibraryManagementSystem/issues/1)
     * [FR1.2:The system must display whether a book is available or checked out.](https://github.com/ebenezermamidi-bsu/CS690-Project-LibraryManagementSystem/issues/2)
     * [FR1.3:The system should display whether a checked-out book is overdue.](https://github.com/ebenezermamidi-bsu/CS690-Project-LibraryManagementSystem/issues/3)
-    * [NFR1.1:The system should display interactive menu options for users.](https://github.com/ebenezermamidi-bsu/CS690-Project-LibraryManagementSystem/issues/14)
 * UC2: Borrow and Return a Book
     * [FR2.1:The system must record when a book is borrowed.](https://github.com/ebenezermamidi-bsu/CS690-Project-LibraryManagementSystem/issues/4)
     * [FR2.2:The system must assign and store a due date for borrowed books.](https://github.com/ebenezermamidi-bsu/CS690-Project-LibraryManagementSystem/issues/5)
@@ -61,8 +60,11 @@ At the end of the day, Aisha reflects on the library’s challenges. “We’ve 
     * [FR5.1:The system must identify overdue books based on stored due dates.](https://github.com/ebenezermamidi-bsu/CS690-Project-LibraryManagementSystem/issues/11)
     * [FR5.2:The system should display a list of overdue books and borrowers.](https://github.com/ebenezermamidi-bsu/CS690-Project-LibraryManagementSystem/issues/12)
     * [FR5.3:The system may generate reminders for overdue returns.](https://github.com/ebenezermamidi-bsu/CS690-Project-LibraryManagementSystem/issues/13)
-    * [NFR5.1:The system must reliably calculate overdue status using the system date.](https://github.com/ebenezermamidi-bsu/CS690-Project-LibraryManagementSystem/issues/15)
 
+# Non Functional Requirements
+
+    * [NFR1:The system should display interactive menu options for users.](https://github.com/ebenezermamidi-bsu/CS690-Project-LibraryManagementSystem/issues/14)
+    * [NFR2:The system must reliably calculate overdue status using the system date.](https://github.com/ebenezermamidi-bsu/CS690-Project-LibraryManagementSystem/issues/15)
 
 # Constraints
 
