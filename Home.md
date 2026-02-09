@@ -62,8 +62,8 @@ At the end of the day, Aisha reflects on the library’s challenges. “We’ve 
     * [FR5.3:The system may generate reminders for overdue returns.](https://github.com/ebenezermamidi-bsu/CS690-Project-LibraryManagementSystem/issues/13)
 
 # Non-Functional Requirements
-* [NFR1:The system should display interactive menu options for users.](https://github.com/ebenezermamidi-bsu/CS690-Project-LibraryManagementSystem/issues/14)
-* [NFR2:The system must reliably calculate overdue status using the system date.](https://github.com/ebenezermamidi-bsu/CS690-Project-LibraryManagementSystem/issues/15)
+* [NFR1:Usability - The system should display interactive menu options for users.](https://github.com/ebenezermamidi-bsu/CS690-Project-LibraryManagementSystem/issues/14)
+* [NFR2:Reliability - The system must reliably calculate overdue status using the system date.](https://github.com/ebenezermamidi-bsu/CS690-Project-LibraryManagementSystem/issues/15)
 
 # Constraints
 
