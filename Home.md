@@ -30,40 +30,40 @@ At the end of the day, Aisha reflects on the library’s challenges. “We’ve 
 
 # Business Requirement
 
-* BR1: We create a software that helps a small community library manage its books and daily activities in an organized way. The purpose of this Library Management System project is to replace manual record keeping with a software that tracks book availability, borrowing, returns, renewals, and inventory, making library operations easier, more accurate, and efficient.
+* BR1: We create a software that helps a library manage its books and daily activities in an organized way. The purpose of this Library Management System project is to replace manual record keeping with a software that tracks book availability, borrowing, returns, renewals, and inventory, making library operations easier, more accurate, and efficient.
 
 # Use Cases
 
-* UC1: Search and Check Book Availability
-* UC2: Borrow and Return a Book
-* UC3: Renew a Borrowed Book
-* UC4: Manage Inventory
-* UC5: Track and Remind Overdue Books
+* UC 1: Search and Check Book Availability
+* UC 2: Borrow and Return a Book
+* UC 3: Renew a Borrowed Book
+* UC 4: Manage Inventory
+* UC 5: Track and Remind Overdue Books
 
 # Functional Requirements
 
-* UC1: Search and Check Book Availability
-    * [FR1.1:The system must allow users to search books by title, author or topic.](https://github.com/ebenezermamidi-bsu/CS690-Project-LibraryManagementSystem/issues/1)
-    * [FR1.2:The system must display whether a book is available or checked out.](https://github.com/ebenezermamidi-bsu/CS690-Project-LibraryManagementSystem/issues/2)
-    * [FR1.3:The system should display whether a checked-out book is overdue.](https://github.com/ebenezermamidi-bsu/CS690-Project-LibraryManagementSystem/issues/3)
-* UC2: Borrow and Return a Book
-    * [FR2.1:The system must record when a book is borrowed.](https://github.com/ebenezermamidi-bsu/CS690-Project-LibraryManagementSystem/issues/4)
-    * [FR2.2:The system must assign and store a due date for borrowed books.](https://github.com/ebenezermamidi-bsu/CS690-Project-LibraryManagementSystem/issues/5)
-    * [FR2.3:The system must update the book status when a book is returned.](https://github.com/ebenezermamidi-bsu/CS690-Project-LibraryManagementSystem/issues/6)
-* UC3: Renew a Borrowed Book
-    * [FR3.1:The system should allow renewal of a borrowed book.](https://github.com/ebenezermamidi-bsu/CS690-Project-LibraryManagementSystem/issues/7)
-    * [FR3.2:The system should update the due date after renewal.](https://github.com/ebenezermamidi-bsu/CS690-Project-LibraryManagementSystem/issues/8)
-* UC4: Manage Inventory
-    * [FR4.1:The system must allow adding new books to the inventory.](https://github.com/ebenezermamidi-bsu/CS690-Project-LibraryManagementSystem/issues/9)
-    * [FR4.2:The system should allow updating book details such as category or location.](https://github.com/ebenezermamidi-bsu/CS690-Project-LibraryManagementSystem/issues/10)
-* UC5: Track and Remind Overdue Books
-    * [FR5.1:The system must identify overdue books based on stored due dates.](https://github.com/ebenezermamidi-bsu/CS690-Project-LibraryManagementSystem/issues/11)
-    * [FR5.2:The system should display a list of overdue books and borrowers.](https://github.com/ebenezermamidi-bsu/CS690-Project-LibraryManagementSystem/issues/12)
-    * [FR5.3:The system may generate reminders for overdue returns.](https://github.com/ebenezermamidi-bsu/CS690-Project-LibraryManagementSystem/issues/13)
+* UC 1: Search and Check Book Availability
+    * [FR 1.1:The system must allow users to search books by title, author or topic.](https://github.com/ebenezermamidi-bsu/CS690-Project-LibraryManagementSystem/issues/1)
+    * [FR 1.2:The system must display whether a book is available or checked out.](https://github.com/ebenezermamidi-bsu/CS690-Project-LibraryManagementSystem/issues/2)
+    * [FR 1.3:The system should display whether a checked-out book is overdue.](https://github.com/ebenezermamidi-bsu/CS690-Project-LibraryManagementSystem/issues/3)
+* UC 2: Borrow and Return a Book
+    * [FR 2.1:The system must record when a book is borrowed.](https://github.com/ebenezermamidi-bsu/CS690-Project-LibraryManagementSystem/issues/4)
+    * [FR 2.2:The system must assign and store a due date for borrowed books.](https://github.com/ebenezermamidi-bsu/CS690-Project-LibraryManagementSystem/issues/5)
+    * [FR 2.3:The system must update the book status when a book is returned.](https://github.com/ebenezermamidi-bsu/CS690-Project-LibraryManagementSystem/issues/6)
+* UC 3: Renew a Borrowed Book
+    * [FR 3.1:The system should allow renewal of a borrowed book.](https://github.com/ebenezermamidi-bsu/CS690-Project-LibraryManagementSystem/issues/7)
+    * [FR 3.2:The system should update the due date after renewal.](https://github.com/ebenezermamidi-bsu/CS690-Project-LibraryManagementSystem/issues/8)
+* UC 4: Manage Inventory
+    * [FR 4.1:The system must allow adding new books to the inventory.](https://github.com/ebenezermamidi-bsu/CS690-Project-LibraryManagementSystem/issues/9)
+    * [FR 4.2:The system should allow updating book details such as category or location.](https://github.com/ebenezermamidi-bsu/CS690-Project-LibraryManagementSystem/issues/10)
+* UC 5: Track and Remind Overdue Books
+    * [FR 5.1:The system must identify overdue books based on stored due dates.](https://github.com/ebenezermamidi-bsu/CS690-Project-LibraryManagementSystem/issues/11)
+    * [FR 5.2:The system should display a list of overdue books and borrowers.](https://github.com/ebenezermamidi-bsu/CS690-Project-LibraryManagementSystem/issues/12)
+    * [FR 5.3:The system may generate reminders for overdue returns.](https://github.com/ebenezermamidi-bsu/CS690-Project-LibraryManagementSystem/issues/13)
 
 # Non-Functional Requirements
-* [NFR1:Usability - The system should display interactive menu options for users.](https://github.com/ebenezermamidi-bsu/CS690-Project-LibraryManagementSystem/issues/14)
-* [NFR2:Reliability - The system must reliably calculate overdue status using the system date.](https://github.com/ebenezermamidi-bsu/CS690-Project-LibraryManagementSystem/issues/15)
+* [NFR 1:Usability - The system should be easily usable for users through console inputs.](https://github.com/ebenezermamidi-bsu/CS690-Project-LibraryManagementSystem/issues/14)
+* [NFR 2:Reliability - The system must be reliable in its calculations like due dates.](https://github.com/ebenezermamidi-bsu/CS690-Project-LibraryManagementSystem/issues/15)
 
 # Constraints
 
