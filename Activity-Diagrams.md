@@ -11,5 +11,8 @@
 
 
 ## UC 4: Manage Inventory
+<img width="730" height="786" alt="image" src="https://github.com/user-attachments/assets/29c83b26-9758-4fa6-880d-9939868d6947" />
+
 
 ## UC 5: Track and Remind Overdue Books
+<img width="801" height="813" alt="image" src="https://github.com/user-attachments/assets/027b1750-873a-4bb4-b690-5c15b5d46895" />
