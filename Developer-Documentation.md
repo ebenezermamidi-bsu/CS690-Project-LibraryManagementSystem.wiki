@@ -1,6 +1,6 @@
 
 ### SDKs & Tools
-* Install .NET SDK Version 8 from the official page [.NET SDK](https://dotnet.microsoft.com/en-us/download/visual-studio-sdks) or through packages in your Linux distro
+* Install .NET SDK Version 10 from the official page [.NET SDK](https://dotnet.microsoft.com/en-us/download/visual-studio-sdks) or through packages in your Linux distro
 * Install Git from the official page Git [GIT](https://git-scm.com/) or through packages in your Linux distro
 
 ### Clone the repository in your local
