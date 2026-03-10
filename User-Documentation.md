@@ -1,4 +1,4 @@
-This document is to show how to run and use the Library Management System. This is a console-based application developed using .NET. The system allows users to search for books, view book availability and perform borrowing and returning transactions.
+This document is shows how to run and use the Library Management System. This is a console-based application developed using .NET. The system allows users to search for books, view book availability and perform borrowing and returning transactions.
 
 ## Run the application
 * You can follow the steps in the [deployment document](https://github.com/ebenezermamidi-bsu/CS690-Project-LibraryManagementSystem/wiki/Deployment-Documentation) to run it in your local.
@@ -40,10 +40,10 @@ This document is to show how to run and use the Library Management System. This 
 * The results will display:
 
       Book ID
-      Title
-      Author
-      Category
-      Availability status
+      Book Title
+      Book Author
+      Book Category
+      Book Availability status
 
    <img width="1010" height="233" alt="image" src="https://github.com/user-attachments/assets/16b66af4-ad6d-4d47-899f-03697c710e47" />
 
