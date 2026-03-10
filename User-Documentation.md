@@ -68,6 +68,7 @@ This document shows how to run and use the Library Management System. This is a 
 
    <img width="236" height="67" alt="image" src="https://github.com/user-attachments/assets/e07f2862-7ee5-498a-9d42-9d97335eedbb" />
 
+   * _Please note that this is the default username password. This can be changed and new user accounts can be created from the application in future releases._
 * The system will verify the credentials and display the below Librarian menu:
 
       Search Book
