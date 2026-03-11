@@ -7,7 +7,7 @@
 
 
 ## UC 3: Renew a Borrowed Book
-<img width="861" height="784" alt="image" src="https://github.com/user-attachments/assets/afa9ff7d-7c45-4cbf-8b0d-bb834272247a" />
+<img width="688" height="668" alt="image" src="https://github.com/user-attachments/assets/1e18a369-567d-4204-a5c7-b2765d63100b" />
 
 
 ## UC 4: Manage Inventory
