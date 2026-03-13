@@ -35,7 +35,7 @@ This document shows how to run and use the Library Management System. This is a 
 
    <img width="1010" height="91" alt="image" src="https://github.com/user-attachments/assets/4ce04dbe-eb01-4af2-b8e9-315321f23eb1" />
 
-* Users need to enter the Title of the book they are trying to find. If there are matches, they are displayed as a table.
+* Users need to enter the search word of the book they are trying to find. If there are matches, they are displayed as a table.
 
 * The results will display:
 
@@ -44,10 +44,11 @@ This document shows how to run and use the Library Management System. This is a 
       Book Author
       Book Category
       Book Availability status
+      Book Due Date (If borrowed)
 
-   <img width="1010" height="233" alt="image" src="https://github.com/user-attachments/assets/16b66af4-ad6d-4d47-899f-03697c710e47" />
+   <img width="1014" height="325" alt="image" src="https://github.com/user-attachments/assets/efda448f-ce99-4940-aac7-e4752b04aec0" />
 
-* Similarly, users can select "Author" or "Category" and enter the keyword to search.
+* Above example searches for all the books with Author names having letter "e". Search is case insensitive. Other example search keys can be "Jane" or "George" etc.
 * If there are no matches, a message "No books found." will be displayed. 
 
    <img width="1014" height="103" alt="image" src="https://github.com/user-attachments/assets/22c76843-bfe9-49f6-973b-731a6d24bef9" />
@@ -55,21 +56,31 @@ This document shows how to run and use the Library Management System. This is a 
 
 * When users select "All" option in search menu, all the books in the system are displayed.
 
-   <img width="1003" height="323" alt="image" src="https://github.com/user-attachments/assets/34bfa999-b564-4d54-ac87-852164579213" />
+   <img width="1124" height="329" alt="image" src="https://github.com/user-attachments/assets/5634a9da-4593-44fe-b324-51991b62fb85" />
 
  ### Login
 
-* To access features like Borrowing, Returning, users must log in.
+* To access features Borrowing, Returning, users must log in as Staff/Librarian.
+* To access feature Renewing, users must log in as Member/Patron.
+* System will automatically detect the user role when logged in, and show appropriate menu.
 
 * Select "Login" from the main menu. System will prompt to enter Username and Password. 
 
+      Librarian/Staff Login
+      ----------------------
       Enter your username as admin
       Enter your password as 123
 
-   <img width="236" height="67" alt="image" src="https://github.com/user-attachments/assets/e07f2862-7ee5-498a-9d42-9d97335eedbb" />
+      Librarian/Staff Login
+      ----------------------
+      Enter your username as ebby
+      Enter your password as 123
 
-   * _Please note that this is the default username password. This can be changed and new user accounts can be created from the application in future releases._
-* The system will verify the credentials and display the below Librarian menu:
+   <img width="236" height="67" alt="image" src="https://github.com/user-attachments/assets/e07f2862-7ee5-498a-9d42-9d97335eedbb" />
+   <img width="250" height="71" alt="image" src="https://github.com/user-attachments/assets/f7c72d19-f61b-480c-8f63-7d2687082c21" />
+
+   * _Please note that these are the default username password. They can be changed and new user accounts can be created from the application in future releases._
+* Staff Login : The system will verify the credentials and display the below Librarian menu:
 
       Search Book
       Borrow Book
@@ -78,9 +89,18 @@ This document shows how to run and use the Library Management System. This is a 
 
    <img width="399" height="139" alt="image" src="https://github.com/user-attachments/assets/3fbd15c4-dfe3-4730-9b2b-2624b1a02ca6" />
 
+* Member Login : The system will verify the credentials and display the below Patron/Member menu:
+
+      Search Book
+      Renew Book
+      Logout
+   
+   <img width="291" height="120" alt="image" src="https://github.com/user-attachments/assets/3a58a27e-4a16-4c25-88a9-23b6b4ab6c1d" />
+
+
  ### Borrowing a Book
 
-* Users must login to access this option. Please refer to the "Login" section for help on logging in.
+* Users must login as Staff/Librarian to access this option. Please refer to the "Login" section for help on logging in.
 * Select "Borrow Book" to start borrowing for a patron. System displays a list of Library patrons/members as options, so that user can choose who is the currently borrowing the book.
 
    <img width="286" height="103" alt="image" src="https://github.com/user-attachments/assets/93051e93-7c45-4646-bf85-cab148caa1d8" />
@@ -89,9 +109,9 @@ This document shows how to run and use the Library Management System. This is a 
 
    <img width="355" height="75" alt="image" src="https://github.com/user-attachments/assets/a235386a-a63b-4b1d-977b-6efef6142571" />
 
-* If the book is available (not already borrowed), then the system marks the book as "Borrowed" and displays a success message.
+* If the book is available (not already borrowed), then the system marks the book as "Borrowed", a new due date (14 days from now) is set and displays a success message.
 
-   <img width="479" height="80" alt="image" src="https://github.com/user-attachments/assets/2b18249e-bb03-4c19-91ac-9fd729410019" />
+   <img width="565" height="76" alt="image" src="https://github.com/user-attachments/assets/91716777-8d23-43cd-8889-4123a850b857" />
 
 * If the book is not available, then the system displays a error message.
 
@@ -99,7 +119,7 @@ This document shows how to run and use the Library Management System. This is a 
 
  ### Returning a Book
 
-* Users must login to access this option. Please refer to the "Login" section for help on logging in.
+* Users must login as Staff/Librarian to access this option. Please refer to the "Login" section for help on logging in.
 
 * Please refer to above "Borrowing a book" for help on Login and Librarian Menu.
 
@@ -111,8 +131,31 @@ This document shows how to run and use the Library Management System. This is a 
 
    <img width="607" height="118" alt="image" src="https://github.com/user-attachments/assets/2c04ec05-c343-4fb9-8100-a4e21cb26d20" />
 
+ ### Renewing a Book
+
+* Users must login as Member/Patron to access this option. Please refer to the "Login" section for help on logging in.
+* Users can renew only the books that are not overdue. They can renew only two times.
+* Select "Renew Book" to start renewing a book. System will show a list of all the books that you have already borrowed. 
+
+   <img width="387" height="117" alt="image" src="https://github.com/user-attachments/assets/28953b0a-54ca-4682-af6d-6dbaa98069a7" />
+
+* If the renewal is success, due date is extended by another 7 days and displays success message.
+
+   <img width="417" height="40" alt="image" src="https://github.com/user-attachments/assets/96614d03-e3dd-462a-bbbe-849b844bbaab" />
+
+* If the selected book ID is already overdue, system displays an error message.
+
+   <img width="375" height="132" alt="image" src="https://github.com/user-attachments/assets/1100be44-8340-4a24-ac59-f2639e2e73a4" />
+   <br/>
+   <br/>
+   <img width="677" height="40" alt="image" src="https://github.com/user-attachments/assets/c24c8ba3-a7c7-411c-aa7a-65ca4f54a4c1" />
+
+* If the selected book ID is already renewed two times, system displays an error message.
+
+   <img width="549" height="41" alt="image" src="https://github.com/user-attachments/assets/14f17ae6-20cd-43af-84d8-205f6155a8d6" />
+
  ### Logout
-* Select "Logout" to logout as Librarian and return to main menu. 
+* Select "Logout" to logout as Librarian or Member and return to main menu. 
 
    <img width="553" height="119" alt="image" src="https://github.com/user-attachments/assets/f46daa15-2d27-423f-b598-7a3c0bfc8750" />
 
