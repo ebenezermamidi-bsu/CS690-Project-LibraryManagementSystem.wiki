@@ -71,7 +71,7 @@ This document shows how to run and use the Library Management System. This is a 
       Enter your username as admin
       Enter your password as 123
 
-      Librarian/Staff Login
+      Member/Patron Login
       ----------------------
       Enter your username as ebby
       Enter your password as 123
