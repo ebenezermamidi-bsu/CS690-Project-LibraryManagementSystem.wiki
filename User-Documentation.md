@@ -4,6 +4,7 @@ This document shows how to run and use the Library Management System. This is a 
 * You can follow the steps in the [deployment document](https://github.com/ebenezermamidi-bsu/CS690-Project-LibraryManagementSystem/wiki/Deployment-Documentation) to run it in your local.
 
 ## Usage
+ ### Main Menu
 * When the application starts, the system displays a welcome message and shows the main menu.
 
    <img width="1011" height="213" alt="image" src="https://github.com/user-attachments/assets/0a46f6ae-622b-4a9b-86bb-a095680c3559" />
@@ -31,7 +32,7 @@ This document shows how to run and use the Library Management System. This is a 
 
    <img width="1017" height="156" alt="image" src="https://github.com/user-attachments/assets/a463f75e-6b3f-46c2-803a-99dd95d927d6" />
 
-* When users select either "Title" or "Author" or "Category", system will ask users to enter search keyword. 
+* When users select either "Title" or "Author", system will ask users to enter search keyword. 
 
    <img width="1010" height="91" alt="image" src="https://github.com/user-attachments/assets/4ce04dbe-eb01-4af2-b8e9-315321f23eb1" />
 
@@ -43,20 +44,27 @@ This document shows how to run and use the Library Management System. This is a 
       Book Title
       Book Author
       Book Category
+      Book Location
       Book Availability status
       Book Due Date (If borrowed)
 
-   <img width="1014" height="325" alt="image" src="https://github.com/user-attachments/assets/efda448f-ce99-4940-aac7-e4752b04aec0" />
+   <img width="1083" height="326" alt="image" src="https://github.com/user-attachments/assets/9f71dc70-9a92-47f0-a7fb-4a33279adf9e" />
+
 
 * Above example searches for all the books with Author names having letter "e". Search is case insensitive. Other example search keys can be "Jane" or "George" etc.
 * If there are no matches, a message "No books found." will be displayed. 
 
    <img width="1014" height="103" alt="image" src="https://github.com/user-attachments/assets/22c76843-bfe9-49f6-973b-731a6d24bef9" />
 
+* When users select "Category", system will display a list of Categories, from which users can select one.
+
+   <img width="600" height="259" alt="image" src="https://github.com/user-attachments/assets/a22b6b43-7a4c-427e-9dd8-f74bed835079" />
+
 
 * When users select "All" option in search menu, all the books in the system are displayed.
 
-   <img width="1124" height="329" alt="image" src="https://github.com/user-attachments/assets/5634a9da-4593-44fe-b324-51991b62fb85" />
+   <img width="1228" height="327" alt="image" src="https://github.com/user-attachments/assets/55c42110-96a1-4710-beeb-a199bb54bdd5" />
+
 
  ### Login
 
