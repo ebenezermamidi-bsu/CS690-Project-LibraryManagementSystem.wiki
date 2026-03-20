@@ -185,6 +185,28 @@ This document shows how to run and use the Library Management System. This is a 
 
    <img width="683" height="115" alt="image" src="https://github.com/user-attachments/assets/a89039dc-aa35-4aee-b460-10604735d793" />
 
+ ### View Overdue Reminders
+
+* Users must login as Staff/Librarian to access this option. Please refer to the "Login" section for help on logging in.
+   
+   <img width="373" height="176" alt="image" src="https://github.com/user-attachments/assets/3d46840e-653e-4a8d-9cf3-cff8c1717783" />
+
+* Select "View Overdue Reminders" to view a list all current overdue books. System displays Book Name, name of the member borrowed and the due date.
+
+   <img width="315" height="108" alt="image" src="https://github.com/user-attachments/assets/4ec22b27-4baf-4110-8be9-bb33e2c8ef04" />
+
+
+ ### Generate Reminders
+
+* Users must login as Staff/Librarian to access this option. Please refer to the "Login" section for help on logging in.
+
+   <img width="448" height="177" alt="image" src="https://github.com/user-attachments/assets/f94d4c8d-ebe8-41fa-a156-af79aa7e914f" />
+
+* Select "Generate Reminders" so the system can generate reminder text which can be shared with the patron members.
+* This feature will be enhanced to automatically send the messages to members via email when this option is selected.   
+
+   <img width="583" height="41" alt="image" src="https://github.com/user-attachments/assets/2c93076f-138b-4a93-94f4-a51891ee0d11" />
+
  ### Logout
 * Select "Logout" to logout as Librarian or Member and return to main menu. 
 
