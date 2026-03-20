@@ -165,6 +165,26 @@ This document shows how to run and use the Library Management System. This is a 
 
    <img width="549" height="41" alt="image" src="https://github.com/user-attachments/assets/14f17ae6-20cd-43af-84d8-205f6155a8d6" />
 
+ ### Manage Book -> Add Book
+
+* Users must login as Staff/Librarian to access this option. Please refer to the "Login" section for help on logging in.
+
+   <img width="459" height="142" alt="image" src="https://github.com/user-attachments/assets/55ad5f40-420b-40ae-a383-1bc6636ea55c" />
+
+* Select "Add Book" to add a new book to the Library database. System will ask to input various book attributes like Title, Author, Category, Location etc. and displays a success message.
+
+   <img width="709" height="155" alt="image" src="https://github.com/user-attachments/assets/9b3bbf97-55f7-4046-b701-447e9b13e44b" />
+
+ ### Manage Book -> Update Book
+
+* Users must login as Staff/Librarian to access this option. Please refer to the "Login" section for help on logging in.
+
+   <img width="378" height="118" alt="image" src="https://github.com/user-attachments/assets/184ad537-b4e5-481d-a9f3-a619e3b95ded" />
+
+* Select "Update Book" to update Category or Location of an existing book in the Library database. System will ask to input Book ID, new Category, and new Location, and displays a success message.
+
+   <img width="683" height="115" alt="image" src="https://github.com/user-attachments/assets/a89039dc-aa35-4aee-b460-10604735d793" />
+
  ### Logout
 * Select "Logout" to logout as Librarian or Member and return to main menu. 
 
