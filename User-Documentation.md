@@ -93,9 +93,12 @@ This document shows how to run and use the Library Management System. This is a 
       Search Book
       Borrow Book
       Return Book
+      Manage Book
+      View Overdue Books
+      Generate Reminders
       Logout
 
-   <img width="399" height="139" alt="image" src="https://github.com/user-attachments/assets/3fbd15c4-dfe3-4730-9b2b-2624b1a02ca6" />
+   <img width="478" height="199" alt="image" src="https://github.com/user-attachments/assets/fcd2dcab-41c1-4e48-8162-5c817f382ce9" />
 
 * Member Login : The system will verify the credentials and display the below Patron/Member menu:
 
