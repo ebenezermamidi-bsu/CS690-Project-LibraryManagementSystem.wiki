@@ -17,6 +17,10 @@ This document shows how to run and use the Library Management System. This is a 
 
  * _Users can search for books without logging in. However borrowing, returning books require login._
 
+
+***
+
+
  ### Searching for Books
 
 * The search feature allows users to find books in the library catalog.
@@ -66,7 +70,11 @@ This document shows how to run and use the Library Management System. This is a 
    <img width="1228" height="327" alt="image" src="https://github.com/user-attachments/assets/55c42110-96a1-4710-beeb-a199bb54bdd5" />
 
 
+***
+
+
  ### Login
+
 
 * To access features Borrowing, Returning, users must log in as Staff/Librarian.
 * To access feature Renewing, users must log in as Member/Patron.
@@ -109,6 +117,9 @@ This document shows how to run and use the Library Management System. This is a 
    <img width="291" height="120" alt="image" src="https://github.com/user-attachments/assets/3a58a27e-4a16-4c25-88a9-23b6b4ab6c1d" />
 
 
+***
+
+
  ### Borrowing a Book
 
 * Users must login as Staff/Librarian to access this option. Please refer to the "Login" section for help on logging in.
@@ -128,6 +139,10 @@ This document shows how to run and use the Library Management System. This is a 
 
    <img width="363" height="77" alt="image" src="https://github.com/user-attachments/assets/e11dfdb0-6db4-4efd-a217-0d01bad39fd0" />
 
+
+***
+
+
  ### Returning a Book
 
 * Users must login as Staff/Librarian to access this option. Please refer to the "Login" section for help on logging in.
@@ -141,6 +156,10 @@ This document shows how to run and use the Library Management System. This is a 
 * If the entered book ID is invalid are not currently borrowed, system displays an error message.
 
    <img width="607" height="118" alt="image" src="https://github.com/user-attachments/assets/2c04ec05-c343-4fb9-8100-a4e21cb26d20" />
+
+
+***
+
 
  ### Renewing a Book
 
@@ -165,6 +184,10 @@ This document shows how to run and use the Library Management System. This is a 
 
    <img width="549" height="41" alt="image" src="https://github.com/user-attachments/assets/14f17ae6-20cd-43af-84d8-205f6155a8d6" />
 
+
+***
+
+
  ### Manage Book -> Add Book
 
 * Users must login as Staff/Librarian to access this option. Please refer to the "Login" section for help on logging in.
@@ -184,6 +207,10 @@ This document shows how to run and use the Library Management System. This is a 
 * Select "Update Book" to update Category or Location of an existing book in the Library database. System will ask to input Book ID, new Category, and new Location, and displays a success message.
 
    <img width="683" height="115" alt="image" src="https://github.com/user-attachments/assets/a89039dc-aa35-4aee-b460-10604735d793" />
+
+
+***
+
 
  ### View Overdue Reminders
 
@@ -206,6 +233,10 @@ This document shows how to run and use the Library Management System. This is a 
 * This feature will be enhanced to automatically send the messages to members via email when this option is selected.   
 
    <img width="583" height="41" alt="image" src="https://github.com/user-attachments/assets/2c93076f-138b-4a93-94f4-a51891ee0d11" />
+
+
+***
+
 
  ### Logout
 * Select "Logout" to logout as Librarian or Member and return to main menu. 
