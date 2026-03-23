@@ -69,6 +69,11 @@ This document shows how to run and use the Library Management System. This is a 
 
    <img width="1228" height="327" alt="image" src="https://github.com/user-attachments/assets/55c42110-96a1-4710-beeb-a199bb54bdd5" />
 
+* Book Availability Status
+
+      Available - Book is available for borrowing.
+      Borrowed - Bool is already borrowed. Book is not available for borrowing.
+      Overdue - Book is borrowed and past the due date, still not returned.
 
 ***
 
